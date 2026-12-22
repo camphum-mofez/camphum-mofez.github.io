@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>鬼畜攻h_作品推荐与创作解析_鬼畜攻h社区</title>
+<meta name="description" content="鬼畜攻h专注鬼畜攻h作品推荐、创作解析与社区交流，汇集热门作品、素材技巧、角色设定与年度专题，带你读懂鬼畜攻h的独特魅力与创作脉络。">
+<meta name="keywords" content="鬼畜攻h,鬼畜攻h作品,鬼畜攻h创作,鬼畜攻h社区,鬼畜攻h解析">
+<meta name="author" content="鬼畜攻h">
+<meta property="og:title" content="鬼畜攻h_作品推荐与创作解析_鬼畜攻h社区">
+<meta property="og:description" content="鬼畜攻h作品推荐、创作解析与社区交流平台，汇集热门作品、素材技巧与年度专题。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://example.com/guichugongh/">
+<style>
+:root{
+  --brand:#7a3fd6;
+  --brand-dark:#4f2499;
+  --brand-light:#b48cf0;
+  --accent:#ff4d8d;
+  --ink:#1d1630;
+  --ink-soft:#4a4160;
+  --muted:#7b7391;
+  --line:#e6e0f5;
+  --bg:#f7f4fd;
+  --bg-alt:#ffffff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(78,42,146,.10);
+  --shadow-hover:0 14px 38px rgba(78,42,146,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  letter-spacing:.2px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.35rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;font-size:1rem;font-weight:900;flex:0 0 auto;
+}
+.nav-desktop{display:flex;gap:.25rem;align-items:center}
+.nav-desktop a{
+  padding:.5rem .85rem;border-radius:10px;font-weight:600;font-size:.95rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-desktop a:hover{background:#f0e9ff;color:var(--brand-dark)}
+.nav-desktop a.active{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.5rem}
+.search-wrap{
+  display:flex;align-items:center;gap:.4rem;background:#f2edfd;border:1px solid var(--line);
+  border-radius:999px;padding:.32rem .8rem;
+}
+.search-wrap input{
+  border:0;background:transparent;outline:none;font-size:.9rem;width:9.5rem;color:var(--ink);
+}
+.search-wrap input::placeholder{color:var(--muted)}
+.search-wrap svg{flex:0 0 auto;opacity:.65}
+.menu-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  width:44px;height:44px;font-size:1.25rem;line-height:1;align-items:center;justify-content:center;
+}
+.nav-mobile{display:none}
+.nav-mobile.open{display:block}
+.nav-mobile a{
+  display:block;padding:.85rem 1rem;border-radius:12px;font-weight:600;color:var(--ink-soft);
+  margin:.25rem 0;background:#faf8ff;
+}
+.nav-mobile a:hover{background:#efe7ff;color:var(--brand-dark)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(255,77,141,.22),transparent 62%),
+    radial-gradient(800px 460px at 88% 0%,rgba(122,63,214,.28),transparent 60%),
+    linear-gradient(160deg,#ffffff 0%,#f5f0ff 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  position:relative;z-index:2;padding:clamp(2.6rem,6vw,5rem) 0 clamp(2.4rem,5vw,4.4rem);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.hero h1{
+  font-size:clamp(2rem,4.4vw,3.1rem);line-height:1.22;margin:0 0 1rem;
+  color:var(--brand-dark);letter-spacing:-.5px;
+}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero-lead{font-size:clamp(1rem,1.45vw,1.12rem);color:var(--ink-soft);max-width:36em;margin:0 0 1.6rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.3rem}
+.badge{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;
+  font-size:.82rem;font-weight:600;color:var(--brand-dark);box-shadow:var(--shadow);
+}
+.badge b{color:var(--accent)}
+.cta-row{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:12px;padding:.85rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-dark));color:#fff;box-shadow:0 10px 24px rgba(122,63,214,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(122,63,214,.42)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand-light)}
+.btn-ghost:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-visual{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.hero-card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);transition:transform .25s,box-shadow .25s;
+}
+.hero-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.hero-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{padding:.65rem .85rem;font-size:.82rem;font-weight:600;color:var(--ink-soft)}
+.hero-card:nth-child(1){transform:translateY(-14px)}
+.hero-card:nth-child(4){transform:translateY(-14px)}
+.hero-card:nth-child(1):hover,.hero-card:nth-child(4):hover{transform:translateY(-20px)}
+
+/* sections */
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-alt{background:var(--bg-alt);border-block:1px solid var(--line)}
+.sec-head{max-width:64ch;margin-bottom:2rem}
+.sec-eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;
+  color:var(--accent);background:#ffe9f1;border-radius:999px;padding:.22rem .8rem;margin-bottom:.7rem;
+}
+.sec-head h2{font-size:clamp(1.5rem,3vw,2.1rem);margin:.2rem 0 .7rem;color:var(--brand-dark);line-height:1.3}
+.sec-head p{margin:0;color:var(--ink-soft)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.stat:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--muted);font-weight:600}
+
+/* filter + works */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;
+  font-size:.88rem;font-weight:600;color:var(--ink-soft);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(122,63,214,.28)}
+.filter-note{font-size:.85rem;color:var(--muted);margin-left:auto}
+.works-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.work{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.work:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.work-media{position:relative;overflow:hidden}
+.work-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s}
+.work:hover .work-media img{transform:scale(1.06)}
+.work-tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(29,22,48,.72);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.2rem .62rem;border-radius:999px;backdrop-filter:blur(6px);
+}
+.work-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.work-body h3{margin:0;font-size:1.06rem;color:var(--brand-dark);line-height:1.4}
+.work-body p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.work-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.5rem}
+.tags{display:flex;gap:.35rem;flex-wrap:wrap}
+.tag{font-size:.72rem;font-weight:700;color:var(--brand-dark);background:#f0e9ff;border-radius:6px;padding:.16rem .5rem}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.32rem .72rem;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#ffe9f1;border-color:var(--accent);color:var(--accent)}
+.like-btn.liked .heart{transform:scale(1.18)}
+.heart{display:inline-block;transition:transform .2s}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:start}
+.accordion{display:flex;flex-direction:column;gap:.8rem}
+.acc-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.acc-btn{
+  width:100%;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  background:#fff;border:0;padding:1rem 1.15rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  text-align:left;transition:background .2s;
+}
+.acc-btn:hover{background:#faf7ff}
+.acc-btn .plus{font-size:1.2rem;color:var(--accent);transition:transform .25s;flex:0 0 auto}
+.acc-item.open .acc-btn .plus{transform:rotate(45deg)}
+.acc-panel{max-height:0;overflow:hidden;transition:max-height .35s ease}
+.acc-panel p{margin:0;padding:0 1.15rem 1.1rem;color:var(--ink-soft);font-size:.93rem}
+.aside-card{
+  background:linear-gradient(160deg,#fff,#f6f1ff);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.aside-card h3{margin:.1rem 0 .8rem;color:var(--brand-dark);font-size:1.1rem}
+.checklist{list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:.55rem}
+.checklist li{display:flex;gap:.55rem;font-size:.92rem;color:var(--ink-soft)}
+.checklist li::before{content:"✦";color:var(--accent);font-weight:900;flex:0 0 auto}
+.aside-card img{border-radius:12px;margin-bottom:1rem;aspect-ratio:16/9;object-fit:cover;width:100%}
+
+/* news */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:1.6rem}
+.news-main{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.news-main img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.news-main-body{padding:1.2rem 1.3rem 1.4rem}
+.news-main-body h3{margin:.3rem 0 .6rem;font-size:1.25rem;color:var(--brand-dark)}
+.news-main-body p{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+.news-list{display:flex;flex-direction:column;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.95rem 1.05rem;
+  box-shadow:var(--shadow);transition:transform .2s,box-shadow .2s;
+}
+.news-item:hover{transform:translateX(4px);box-shadow:var(--shadow-hover)}
+.news-item time{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.5px}
+.news-item h4{margin:.28rem 0 .3rem;font-size:1rem;color:var(--brand-dark);line-height:1.4}
+.news-item p{margin:0;font-size:.87rem;color:var(--muted)}
+.save-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.8rem;font-weight:700;color:var(--ink-soft);transition:all .2s;
+}
+.save-btn:hover{border-color:var(--brand-light);color:var(--brand-dark)}
+.save-btn.saved{background:#f0e9ff;border-color:var(--brand-light);color:var(--brand-dark)}
+
+/* voices / comments */
+.voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.voice{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.7rem;
+}
+.voice-head{display:flex;align-items:center;gap:.7rem}
+.avatar{width:44px;height:44px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.voice-name{font-weight:800;color:var(--brand-dark);font-size:.95rem}
+.voice-role{font-size:.78rem;color:var(--muted)}
+.voice p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.voice-toggle{
+  align-self:flex-start;border:0;background:#f5f0ff;color:var(--brand-dark);
+  border-radius:999px;padding:.3rem .85rem;font-size:.78rem;font-weight:700;transition:background .2s;
+}
+.voice-toggle:hover{background:#e7dcff}
+.voice-extra{display:none;font-size:.88rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.65rem}
+.voice.open .voice-extra{display:block}
+
+/* join / footer */
+.join{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 58%,var(--accent));
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);box-shadow:0 18px 40px rgba(79,36,153,.3);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.join h2{margin:.2rem 0 .7rem;font-size:clamp(1.4rem,2.6vw,1.9rem);color:#fff}
+.join p{margin:0 0 1.2rem;color:rgba(255,255,255,.88);font-size:.95rem}
+.join input{
+  width:100%;padding:.8rem 1rem;border-radius:12px;border:0;font-size:.92rem;margin-bottom:.7rem;
+  background:rgba(255,255,255,.94);color:var(--ink);
+}
+.join input::placeholder{color:#8b829e}
+.join .btn{background:#fff;color:var(--brand-dark);width:100%;justify-content:center}
+.join .btn:hover{background:#f6f1ff}
+.join-msg{font-size:.85rem;color:#ffe9f1;min-height:1.3em;margin-top:.5rem}
+.join-side ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.92rem}
+.join-side li{display:flex;gap:.5rem;color:rgba(255,255,255,.9)}
+.join-side li::before{content:"›";font-weight:900;color:#ffd0e0}
+
+.site-footer{background:#1d1630;color:#c9c2dd;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.6rem}
+.footer-grid h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.45rem;font-size:.88rem}
+.footer-grid a:hover{color:#fff;text-decoration:underline}
+.footer-brand p{font-size:.88rem;color:#a79fc0;max-width:32ch;margin:.6rem 0 0}
+.footer-bottom{
+  border-top:1px solid #33284f;margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;color:#8f87ab;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:90;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 10px 24px rgba(122,63,214,.4);
+  opacity:0;pointer-events:none;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);z-index:120;
+  background:#1d1630;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:all .3s;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(29,22,48,.55);backdrop-filter:blur(3px);
+  display:none;place-items:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:440px;width:100%;padding:1.5rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+}
+.modal h3{margin:.1rem 0 .6rem;color:var(--brand-dark);font-size:1.15rem}
+.modal p{margin:0 0 1rem;font-size:.92rem;color:var(--ink-soft)}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.modal .btn{padding:.6rem 1.1rem;font-size:.88rem}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-visual{max-width:620px}
+  .works-grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .guide-grid{grid-template-columns:1fr}
+  .news-grid{grid-template-columns:1fr}
+  .voices{grid-template-columns:repeat(2,1fr)}
+  .join{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-desktop{display:none}
+  .menu-toggle{display:inline-flex}
+  .search-wrap{display:none}
+  .hero-card:nth-child(1),.hero-card:nth-child(4){transform:none}
+  .hero-card:nth-child(1):hover,.hero-card:nth-child(4):hover{transform:translateY(-6px)}
+  .works-grid{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .filter-note{margin-left:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .header-inner{flex-wrap:wrap}
+  .nav-mobile{width:100%}
+  .stat strong{font-size:1.5rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="鬼畜攻h 首页">
+      <span class="logo-mark" aria-hidden="true">鬼</span>
+      <span>鬼畜攻h</span>
+    </a>
+    <nav class="nav-desktop" aria-label="主导航">
+      <a href="#works" class="active">热门作品</a>
+      <a href="#guide">创作解析</a>
+      <a href="#news">社区动态</a>
+      <a href="#voices">创作者说</a>
+      <a href="#join">加入我们</a>
+    </nav>
+    <div class="header-actions">
+      <div class="search-wrap" role="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="siteSearch" type="search" placeholder="搜索鬼畜攻h作品" aria-label="搜索鬼畜攻h作品">
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobileNav">☰</button>
+    </div>
+  </div>
+  <nav class="nav-mobile container" id="mobileNav" aria-label="移动端导航">
+    <a href="#works">热门作品</a>
+    <a href="#guide">创作解析</a>
+    <a href="#news">社区动态</a>
+    <a href="#voices">创作者说</a>
+    <a href="#join">加入我们</a>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <div>
+        <h1><em>鬼畜攻h</em>：把节奏、情绪与创意合成为一场线上狂欢</h1>
+        <p class="hero-lead">鬼畜攻h是一个围绕鬼畜攻h作品展开的推荐与解析平台。我们跟踪年度热度作品、拆解剪辑节奏、整理素材与角色设定方法，让每一个喜欢鬼畜攻h的人都能找到清晰的创作路径与稳定的交流场域。</p>
+        <div class="hero-badges">
+          <span class="badge">收录作品 <b>1280+</b></span>
+          <span class="badge">活跃创作者 <b>3400</b></span>
+          <span class="badge">年度专题 <b>6</b> 期</span>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#works">浏览鬼畜攻h作品</a>
+          <a class="btn btn-ghost" href="#guide">查看创作解析</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=640&q=80" alt="鬼畜攻h剪辑台前的音频波形与节奏轨道" loading="lazy">
+          <figcaption>节奏轨道</figcaption>
+        </figure>
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1478737270239-2f02b77fc618?auto=format&fit=crop&w=640&q=80" alt="鬼畜攻h创作者在监听耳机下调整人声采样" loading="lazy">
+          <figcaption>人声采样</figcaption>
+        </figure>
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=640&q=80" alt="鬼畜攻h视频调色台与多轨时间线特写" loading="lazy">
+          <figcaption>多轨合成</figcaption>
+        </figure>
+        <figure class="hero-card">
+          <img src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?auto=format&fit=crop&w=640&q=80" alt="鬼畜攻h作品发布前的社区放映与观众反馈现场" loading="lazy">
+          <figcaption>社区放映</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Works</span>
+        <h2>热门鬼畜攻h作品推荐</h2>
+        <p>按创作方向筛选近期表现突出的鬼畜攻h作品。每条推荐都标注节奏基调与素材类型，方便你快速判断是否值得点开观看、拆解或二创。</p>
+      </div>
+
+      <div class="filter-bar" id="filterBar" role="group" aria-label="作品方向筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="remix">节奏混剪</button>
+        <button class="chip" data-filter="voice">人声鬼畜</button>
+        <button class="chip" data-filter="story">剧情向</button>
+        <button class="chip" data-filter="stage">舞台素材</button>
+        <span class="filter-note" id="filterNote">共 6 部作品</span>
+      </div>
+
+      <div class="works-grid" id="worksGrid">
+        <article class="work" data-cat="remix" data-keywords="节奏 混剪 鼓点 转场">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h节奏混剪作品中的舞台灯光与鼓点视觉" loading="lazy">
+            <span class="work-tag">节奏混剪</span>
+          </div>
+          <div class="work-body">
+            <h3>鼓点重构：把十六分之一拍拆成鬼畜攻h的呼吸</h3>
+            <p>用连续三连音与人声切片制造推进感，中段留出一拍空白形成反差，适合研究鬼畜攻h的节奏骨架。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">三连音</span><span class="tag">转场</span></div>
+              <button class="like-btn" data-likes="268"><span class="heart">♥</span><span class="count">268</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="voice" data-keywords="人声 采样 变调 电音">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h人声鬼畜作品中的麦克风录音特写" loading="lazy">
+            <span class="work-tag">人声鬼畜</span>
+          </div>
+          <div class="work-body">
+            <h3>变调人声实验室：四层和声叠出的鬼畜攻h质感</h3>
+            <p>同一句台词切成四个音高轨道，用轻微的起始时间差营造错落感，是鬼畜攻h人声处理里最稳的一招。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">变调</span><span class="tag">和声</span></div>
+              <button class="like-btn" data-likes="196"><span class="heart">♥</span><span class="count">196</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="story" data-keywords="剧情 分镜 情绪 反转">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h剧情向作品的影院银幕与分镜氛围" loading="lazy">
+            <span class="work-tag">剧情向</span>
+          </div>
+          <div class="work-body">
+            <h3>三分钟小剧场：鬼畜攻h如何用反转收尾</h3>
+            <p>前半段建立日常叙事，后段用节奏突变叠加角色台词，把鬼畜攻h的喜剧张力留在最后一秒。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">分镜</span><span class="tag">反转</span></div>
+              <button class="like-btn" data-likes="342"><span class="heart">♥</span><span class="count">342</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="stage" data-keywords="舞台 灯光 素材 群像">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h舞台素材作品中的乐队演出群像素材" loading="lazy">
+            <span class="work-tag">舞台素材</span>
+          </div>
+          <div class="work-body">
+            <h3>群像舞台素材：鬼畜攻h里的灯光与站位调度</h3>
+            <p>把舞台素材按灯光色温分组，配合鼓点做快速切换，是鬼畜攻h群像作品最常用的组织方式。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">群像</span><span class="tag">灯光</span></div>
+              <button class="like-btn" data-likes="157"><span class="heart">♥</span><span class="count">157</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="remix" data-keywords="节奏 卡点 无缝 衔接">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h卡点衔接作品的时间线剪辑示意" loading="lazy">
+            <span class="work-tag">节奏混剪</span>
+          </div>
+          <div class="work-body">
+            <h3>无缝衔接十二式：鬼畜攻h卡点练习清单</h3>
+            <p>从小幅位移到声画反向，十二个衔接手法逐一演示，适合新手把鬼畜攻h的基本功打牢。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">卡点</span><span class="tag">衔接</span></div>
+              <button class="like-btn" data-likes="221"><span class="heart">♥</span><span class="count">221</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work" data-cat="voice" data-keywords="人声 台词 配音 角色">
+          <div class="work-media">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h台词配音作品中的录音棚场景" loading="lazy">
+            <span class="work-tag">人声鬼畜</span>
+          </div>
+          <div class="work-body">
+            <h3>台词管理术：鬼畜攻h里让角色开口说话</h3>
+            <p>建立台词库并按情绪打标签，让鬼畜攻h作品里每个角色都有稳定的语气与节奏印记。</p>
+            <div class="work-meta">
+              <div class="tags"><span class="tag">台词</span><span class="tag">角色</span></div>
+              <button class="like-btn" data-likes="184"><span class="heart">♥</span><span class="count">184</span></button>
+            </div>
+          </div>
+        </article>
+
+        <p class="empty-note" id="emptyNote" hidden>没有匹配的鬼畜攻h作品，换一个关键词试试。</p>
+      </div>
+
+      <div class="stats" aria-label="社区数据">
+        <div class="stat"><strong>1,280+</strong><span>收录鬼畜攻h作品</span></div>
+        <div class="stat"><strong>3,400</strong><span>实名认证创作者</span></div>
+        <div class="stat"><strong>28 万</strong><span>年度互动次数</span></div>
+        <div class="stat"><strong>96%</strong><span>作品评论正向率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Method</span>
+        <h2>鬼畜攻h创作解析：从素材到成片的五步路</h2>
+        <p>鬼畜攻h的难点不在软件，而在取舍。我们把常见问题整理成可折叠的解析条目，配合右侧清单，帮助你建立一条能重复使用的流程。</p>
+      </div>
+
+      <div class="guide-grid">
+        <div class="accordion" id="accordion">
+          <div class="acc-item open">
+            <button class="acc-btn" aria-expanded="true">第一步｜素材准备：先定节奏再挑画面 <span class="plus" aria-hidden="true">+</span></button>
+            <div class="acc-panel">
+              <p>很多鬼畜攻h新手先堆素材再找音乐，结果画面永远差半拍。更稳的做法是先锁定一段鼓点清晰的音频，再按拍点反推需要的画面类型：需要重复的、需要停顿的、需要爆点的。素材库按情绪和节奏分类，比按角色分类更容易在后期被调用。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">第二步｜节奏拆分：把一句话切成可循环的音节 <span class="plus" aria-hidden="true">+</span></button>
+            <div class="acc-panel">
+              <p>鬼畜攻h的核心手法是人声切片。把完整台词拆成音节，重复、移位、变调，就能产生鬼畜攻h特有的机械趣味。建议先做纯音频草稿，确认循环点是否自然，再动手铺画面，避免在时间线上反复返工。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">第三步｜分镜组织：三段式不要平均用力 <span class="plus" aria-hidden="true">+</span></button>
+            <div class="acc-panel">
+              <p>优秀的鬼畜攻h作品通常有明确的起伏：开场快速建立节奏，中段释放一个低谷让人喘气，尾段再把强度拉满。三段式的时长比例建议控制在 3:4:3，密度可以高，但不要全程等强，否则观众会在三十秒后疲劳。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">第四步｜色彩与转场：让切换可被预测但不无聊 <span class="plus" aria-hidden="true">+</span></button>
+            <div class="acc-panel">
+              <p>鬼畜攻h的转场要服务于节奏，而不是炫技。同一段落内保持色彩语言统一，只在段落交界处做一次明显的风格变化。硬切、闪白、位移是最稳的三种，叠化在快节奏里容易糊成一片，尽量少用。</p>
+            </div>
+          </div>
+          <div class="acc-item">
+            <button class="acc-btn" aria-expanded="false">第五步｜发布与复盘：用数据决定下一次选题 <span class="plus" aria-hidden="true">+</span></button>
+            <div class="acc-panel">
+              <p>发布后重点看三个指标：平均观看完成度、评论里被提及的片段、以及转发时附带的原话。把评论中的高频片段记下来，形成自己的鬼畜攻h爆点清单，下一次创作就能更快找到方向。</p>
+            </div>
+          </div>
+        </div>
+
+        <aside class="aside-card">
+          <img src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=720&q=80" alt="鬼畜攻h创作桌上的素材分类本与调色参考卡" loading="lazy">
+          <h3>发布前自查清单</h3>
+          <ul class="checklist">
+            <li>音频拍点是否与人声切片严格对齐</li>
+            <li>前八秒是否出现可被记住的鬼畜攻h爆点</li>
+            <li>循环段重复次数是否超过观众耐受阈值</li>
+            <li>字幕字体与画面风格是否统一</li>
+            <li>片尾是否留出两秒干净的收束</li>
+            <li>素材来源与授权说明是否完整</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="news">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Updates</span>
+        <h2>鬼畜攻h社区动态与年度专题</h2>
+        <p>这里记录鬼畜攻h社区里正在发生的事：专题发布、创作挑战、素材共享与线下放映。内容持续更新，也欢迎你把正在打磨的鬼畜攻h作品提交给我们。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-main">
+          <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=80" alt="鬼畜攻h年度专题发布会的现场观众与投影画面" loading="lazy">
+          <div class="news-main-body">
+            <span class="tag">年度专题</span>
+            <h3>2026 年度鬼畜攻h专题启动：以“重复”为题</h3>
+            <p>今年的专题聚焦“重复”这一鬼畜攻h最基础也最迷人的语法。我们邀请百位创作者提交各自的重复实验：有人把一句台词循环到失焦，有人用同一段鼓点重构出三种情绪。专题将分四期公布，每期附带作者访谈与拆解。</p>
+            <p>专题期间，社区同步开放“节奏接力”挑战：上一位创作者留下的八拍循环，由下一位在四十八小时内完成画面续写，最终合成一条由百人接力而成的鬼畜攻h长片。</p>
+            <button class="save-btn" data-save="专题">☆ 收藏本专题</button>
+          </div>
+        </article>
+
+        <div class="news-list">
+          <article class="news-item">
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h4>素材库扩容：新增 420 组舞台与乐器镜头</h4>
+            <p>全部素材按色温与运动方向打标，可直接用于鬼畜攻h的节奏切分练习。</p>
+            <button class="save-btn" data-save="素材库">☆ 收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-19">2026-11-19</time>
+            <h4>新人挑战赛结果公布：前八名拆解文章上线</h4>
+            <p>评委重点提及节奏清晰度与人声处理，八篇拆解均配有分轨示意图。</p>
+            <button class="save-btn" data-save="新人挑战赛">☆ 收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-11-06">2026-11-06</time>
+            <h4>线下放映第三场：小剧场里的鬼畜攻h试听会</h4>
+            <p>观众戴耳机观看，现场记录每一段的反应曲线，形成可公开的反馈报告。</p>
+            <button class="save-btn" data-save="线下放映">☆ 收藏</button>
+          </article>
+          <article class="news-item">
+            <time datetime="2026-10-25">2026-10-25</time>
+            <h4>音频规范更新：循环点须标注三帧余量</h4>
+            <p>为保证不同设备下鬼畜攻h作品的节奏一致，提交前请检查循环点位置。</p>
+            <button class="save-btn" data-save="音频规范">☆ 收藏</button>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="voices">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-eyebrow">Voices</span>
+        <h2>创作者说：他们如何理解鬼畜攻h</h2>
+        <p>来自不同方向的鬼畜攻h创作者，讲述各自在节奏、人声与叙事上的选择。点击“展开”可以看到他们更具体的经验与踩过的坑。</p>
+      </div>
+
+      <div class="voices">
+        <article class="voice">
+          <div class="voice-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=120&q=80" alt="鬼畜攻h节奏混剪创作者的头像" loading="lazy">
+            <div>
+              <div class="voice-name">柒拍</div>
+              <div class="voice-role">节奏混剪 · 入行四年</div>
+            </div>
+          </div>
+          <p>“鬼畜攻h对我来说是一种时间的雕刻。同样的八拍，多留半帧空白，情绪就完全不同。”</p>
+          <button class="voice-toggle" aria-expanded="false">展开经验</button>
+          <div class="voice-extra">我最常犯的错是舍不得删。后来强迫自己每段只保留三个动作，作品反而更干净。鬼畜攻h不是素材堆积，是删减之后剩下的那部分。</div>
+        </article>
+
+        <article class="voice">
+          <div class="voice-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="鬼畜攻h人声鬼畜创作者的头像" loading="lazy">
+            <div>
+              <div class="voice-name">阿榭</div>
+              <div class="voice-role">人声鬼畜 · 声音设计</div>
+            </div>
+          </div>
+          <p>“人声是鬼畜攻h里最有温度的部分。变调不是为了怪，而是为了让一句话换一种说法。”</p>
+          <button class="voice-toggle" aria-expanded="false">展开经验</button>
+          <div class="voice-extra">处理人声时我会先录一版最自然的，再故意做出两个错误版本。往往错误版本里的滑音更好听。鬼畜攻h的趣味就藏在那些不太标准的地方。</div>
+        </article>
+
+        <article class="voice">
+          <div class="voice-head">
+            <img class="avatar" src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="鬼畜攻h剧情向创作者的头像" loading="lazy">
+            <div>
+              <div class="voice-name">南山客</div>
+              <div class="voice-role">剧情向 · 分镜设计</div>
+            </div>
+          </div>
+          <p>“给鬼畜攻h一个故事，它就不只是好笑。观众记住的往往是最后那一下反转。”</p>
+          <button class="voice-toggle" aria-expanded="false">展开经验</button>
+          <div class="voice-extra">我习惯先写结尾，再倒推前面需要哪些铺垫。鬼畜攻h的节奏会把观众推得很快，如果没有提前埋好线索，反转就会显得突然。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="join">
+    <div class="container">
+      <div class="join">
+        <div>
+          <h2>把你的鬼畜攻h作品放进社区放映厅</h2>
+          <p>留下邮箱，我们会在每周五发送本周精选与创作挑战。你也可以直接回复投稿，附上作品链接与一句创作说明，编辑会在三个工作日内回信。</p>
+          <form id="joinForm" novalidate>
+            <input type="email" id="joinEmail" placeholder="你的邮箱，例如 creator@example.com" aria-label="订阅邮箱" required>
+            <button class="btn" type="submit">订阅并获取投稿入口</button>
+            <div class="join-msg" id="joinMsg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+        <div class="join-side">
+          <ul>
+            <li>每周五发送鬼畜攻h精选与拆解</li>
+            <li>优先获得年度专题挑战的参与名额</li>
+            <li>投稿后可申请素材共享与校对支持</li>
+            <li>随机抽选参与线下放映与试听会</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>鬼畜攻h</h4>
+        <p>一个专注鬼畜攻h作品推荐、创作解析与社区交流的平台。我们相信节奏可以被设计，情绪也可以被重复。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#works">热门鬼畜攻h作品</a></li>
+          <li><a href="#guide">创作解析</a></li>
+          <li><a href="#news">社区动态</a></li>
+          <li><a href="#voices">创作者说</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <ul>
+          <li><a href="#guide">节奏拆分方法</a></li>
+          <li><a href="#guide">人声处理清单</a></li>
+          <li><a href="#news">素材库更新</a></li>
+          <li><a href="#join">投稿入口</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li><a href="mailto:hello@example.com">合作与投稿邮箱</a></li>
+          <li><a href="#join">线下放映申请</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 鬼畜攻h 社区 · 保留所有权利</span>
+      <span>内容为品牌展示用途，作品信息以社区公告为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">投稿入口已开启</h3>
+    <p>请准备好作品链接、一句创作说明与素材来源清单。提交后编辑会在三个工作日内回复，并给出节奏与人声方面的具体建议。</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalClose">我知道了</button>
+      <button class="btn btn-primary" id="modalCopy">复制投稿链接</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "鬼畜攻h",
+  "url": "https://example.com/guichugongh/",
+  "description": "鬼畜攻h作品推荐、创作解析与社区交流平台，汇集热门作品、素材技巧与年度专题。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/guichugongh/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "鬼畜攻h",
+  "url": "https://example.com/guichugongh/",
+  "description": "围绕鬼畜攻h的创作与交流社区",
+  "sameAs": []
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuToggle=document.getElementById('menuToggle');
+  var mobileNav=document.getElementById('mobileNav');
+  menuToggle.addEventListener('click',function(){
+    var open=mobileNav.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded',open?'true':'false');
+    menuToggle.textContent=open?'✕':'☰';
+  });
+  mobileNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mobileNav.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+      menuToggle.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var works=document.querySelectorAll('.work');
+  var filterNote=document.getElementById('filterNote');
+  var emptyNote=document.getElementById('emptyNote');
+  var currentFilter='all';
+  function applyFilter(){
+    var visible=0;
+    works.forEach(function(w){
+      var show=(currentFilter==='all'||w.dataset.cat===currentFilter);
+      w.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    filterNote.textContent='共 '+visible+' 部作品';
+    emptyNote.hidden=visible!==0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  /* 搜索过滤 */
+  var search=document.getElementById('siteSearch');
+  function doSearch(){
+    var q=search.value.trim().toLowerCase();
+    if(!q){ applyFilter(); return; }
+    var visible=0;
+    works.forEach(function(w){
+      var text=(w.textContent+' '+w.dataset.keywords).toLowerCase();
+      var show=text.indexOf(q)!==-1;
+      w.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    filterNote.textContent=visible?('搜索“'+search.value.trim()+'”找到 '+visible+' 部作品'):'没有匹配的鬼畜攻h作品';
+    emptyNote.hidden=visible!==0;
+    if(!visible){ emptyNote.textContent='没有找到相关鬼畜攻h作品，试试“节奏”“人声”或“剧情”。'; }
+  }
+  search.addEventListener('input',doSearch);
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.count');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.likes,10);
+      var now=parseInt(count.textContent,10);
+      count.textContent=liked?(now+1):(now-1);
+      btn.dataset.likes=liked?(base+1):base;
+      if(liked){ showToast('已点赞，谢谢你喜欢这部鬼畜攻h作品'); }
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      var name=btn.dataset.save;
+      btn.textContent=(saved?'★ 已收藏':'☆ 收藏')+(name==='专题'?'本专题':'');
+      showToast(saved?('已收藏「'+name+'」'):('已取消收藏「'+name+'」'));
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.acc-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var panel=item.querySelector('.acc-panel');
+      var open=item.classList.contains('open');
+      document.querySelectorAll('.acc-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.acc-btn').setAttribute('aria-expanded','false');
+        i.querySelector('.acc-panel').style.maxHeight=null;
+      });
+      if(!open){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight=panel.scrollHeight+'px';
+      }
+    });
+  });
+  var firstPanel=document.querySelector('.acc-item.open .acc-panel');
+  if(firstPanel){ firstPanel.style.maxHeight=firstPanel.scrollHeight+'px'; }
+
+  /* 评论展开 */
+  document.querySelectorAll('.voice-toggle').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.parentElement;
+      var open=card.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+      btn.textContent=open?'收起经验':'展开经验';
+    });
+  });
+
+  /* 订阅表单 + 投稿入口弹窗 */
+  var form=document.getElementById('joinForm');
+  var email=document.getElementById('joinEmail');
+  var msg=document.getElementById('joinMsg');
+  var modal=document.getElementById('modalMask');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      msg.textContent='请填写有效的邮箱地址，例如 creator@example.com';
+      return;
+    }
+    msg.textContent='订阅成功，投稿入口已开启。';
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click',function(e){
+    if(e.target===modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){ modal.classList.remove('show'); }
+  });
+  document.getElementById('modalCopy').addEventListener('click',function(){
+    var link='https://example.com/guichugongh/#join';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('投稿链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制：'+link);
+      });
+    }else{
+      showToast('投稿链接：'+link);
+    }
+    modal.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections=['works','guide','news','voices','join'];
+  var navLinks=document.querySelectorAll('.nav-desktop a');
+  window.addEventListener('scroll',function(){
+    var pos=window.scrollY+140;
+    var activeId='works';
+    sections.forEach(function(id){
+      var el=document.getElementById(id);
+      if(el && el.offsetTop<=pos){ activeId=id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+activeId);
+    });
+  },{passive:true});
+})();
+</script>
+</body>
+</html>
